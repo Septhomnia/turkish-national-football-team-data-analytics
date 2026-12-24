@@ -1,30 +1,40 @@
 # Turkish National Football Team: Data Analytics Project
 
-A descriptive analysis of 660 matches played by the Turkish A National Football Team between 1923 and 2026. The project answers seven research questions about opponents, months, stadiums and cities, clubs, coaches and referees. It was built with Microsoft Excel (cleaned tables, formulas, PivotTables, PivotCharts and slicers) and reported in a written report and a slide deck.
+A descriptive analysis of 660 matches played by the Turkish A National Football Team between 1923 and 2026, covering opponents, months, stadiums and cities, clubs, coaches and referees.
 
-A collaborative academic project completed by **Group C** at **Istanbul Atlas University** for the course *1418211009 Data Visualization* (instructor: Dr. Mustafa Çoruh).
+**Status:** completed academic project. It was built by **Group C** at **Istanbul Atlas University** for the course *1418211009 Data Visualization* (instructor: Dr. Mustafa Çoruh). The repository is a public portfolio edition of the course submission and is not under active development.
 
-## Highlights
+![Match outcomes of the Turkish National Team by decade](docs/images/overview-outcomes-by-decade.png)
 
-- Documented data cleaning: 22 logged checks and corrections, label standardization through lookup tables, and explicit flags for records that could not be verified.
-- Clear metric design: points per match (3-1-0 in every era), tie-aware rankings, and minimum sample sizes so that small groups are not over-interpreted.
-- Seven questions answered with the same structure each time: question, method, formula, table, chart, interpretation, key findings, limitations.
-- Honest scope: every result is descriptive, Q4 is only partly answerable from the available data, and the limitations are written down.
+## Overview
+
+The project examines seven research questions with Microsoft Excel (cleaned tables, formulas, PivotTables, PivotCharts and slicers) and reports the results in a written report and a slide deck. Every question follows the same structure: question, method, formula, table, chart, interpretation, key findings and limitations.
+
+- **Documented data cleaning:** 22 logged checks and corrections, label standardization through lookup tables, and explicit flags for records that could not be verified.
+- **Clear metric design:** points per match (3-1-0 in every era), tie-aware rankings and minimum sample sizes, so that small groups are not over-interpreted.
+- **Honest scope:** every result is descriptive, Q4 can only be answered in part with the available data, and the limitations are written down.
+
+## Getting started
+
+1. **Read the report:** [`docs/report/Turkish-National-Team-Analytics-Report.pdf`](docs/report/Turkish-National-Team-Analytics-Report.pdf) (32 pages). Section 4 explains how the original workbook was built, Section 5 answers the seven questions, and the appendices list the data cleaning and the records to verify.
+2. **Browse the slides:** [`docs/presentation/Turkish-National-Team-Analytics-Presentation.pdf`](docs/presentation/Turkish-National-Team-Analytics-Presentation.pdf) (19 slides) gives the same results in short form.
+3. **Open the workbook:** download [`workbook/Turkish-National-Team-Analytics-Workbook-aggregated.xlsx`](workbook/Turkish-National-Team-Analytics-Workbook-aggregated.xlsx) and open it in Microsoft Excel or a compatible spreadsheet application. Start with the `README` sheet, then the `Dashboard` and the sheets `Q1` to `Q7`. It contains static values and charts, no formulas or PivotTables. The [workbook guide](workbook/README.md) describes every sheet.
+4. **Check the method:** [`methodology/definitions.md`](methodology/definitions.md) defines the metrics, thresholds and ranking rules, and [`methodology/cleaning_log.md`](methodology/cleaning_log.md) lists every correction.
 
 ## Repository contents
 
 | Path | Content |
 |---|---|
-| [`docs/report/`](docs/report/Turkish-National-Team-Analytics-Report.pdf) | Project report (PDF): problem, data, method, results, recommendations, limitations, references |
-| [`docs/presentation/`](docs/presentation/Turkish-National-Team-Analytics-Presentation.pdf) | Presentation slides (PDF, 19 slides) |
-| [`workbook/`](workbook/README.md) | Public aggregated Excel workbook (static values and charts) and a guide to its sheets |
-| [`data/`](data/README.md) | Data notes: what the project used, and what is not published |
-| [`methodology/`](methodology/) | Metric definitions and the full cleaning log |
+| [`docs/report/`](docs/report/) | Project report (PDF) |
+| [`docs/presentation/`](docs/presentation/) | Presentation slides (PDF) |
 | [`docs/images/`](docs/images/) | Charts from the report |
+| [`workbook/`](workbook/) | Public aggregated Excel workbook and its guide |
+| [`methodology/`](methodology/) | Metric definitions and the full cleaning log |
+| [`data/`](data/README.md) | Data notes: what the project used and what is not published |
 
 ## Research questions and key findings
 
-All findings are descriptive. They describe what happened in the data and do not claim causes.
+All findings are descriptive. They describe what happened in the data and do not claim causes. Seven research questions were examined; Q4 is only partly answered.
 
 | # | Question | Result |
 |---|---|---|
@@ -38,17 +48,13 @@ All findings are descriptive. They describe what happened in the data and do not
 
 Overall, Türkiye won 261, drew 150 and lost 249 of the 660 matches: a win rate of 39.5% and 1.41 points per match.
 
-![Match outcomes by decade](docs/images/overview-outcomes-by-decade.png)
-
 ## Method and technical approach
 
 - **Metric:** points per match (PPM) = (3 × wins + draws) ÷ matches, applied to every era instead of the dataset's own historical points column.
 - **Thresholds** (the group's own analytical choices): a month or coach is ranked only with at least 20 matches (January and July have fewer and are shown but not ranked), a referee country with at least 10 matches. Rankings use `RANK.EQ` on the unrounded value; tied entries share a rank and are all shown.
 - **Data preparation:** structured tables, lookup tables for stadium, city and country label corrections, and check cells that reconcile totals (for example wins + draws + losses = 660).
 - **Analysis in the original workbook:** COUNTIFS, SUMIFS, AVERAGEIFS, SUMPRODUCT, RANK.EQ, INDEX/MATCH and exact-match lookups; 21 PivotTables; 11 PivotCharts; 3 slicers on a Dashboard (coach type, period, competition type).
-- **Reporting:** a Word report with a fixed structure per question and a slide deck, both built on the same numbers.
-
-Details are in [`methodology/definitions.md`](methodology/definitions.md) and [`methodology/cleaning_log.md`](methodology/cleaning_log.md).
+- **Reporting:** a Word report with a fixed structure per question and a slide deck, both built on the same numbers. The PDFs in this repository are exports of both.
 
 ## Original academic workbook vs public workbook
 
@@ -61,16 +67,18 @@ Details are in [`methodology/definitions.md`](methodology/definitions.md) and [`
 | Row-level data | Yes | No |
 | Small groups | Shown | Results of groups with fewer than 3 matches are shown as `n<3` |
 
-The original workbook is not published. Section 4 of the report describes it; the workbook README explains what the public edition keeps.
+The original workbook is not published. Section 4 of the report describes it.
 
-## Public edition notes
+**What the public edition leaves out:** student numbers, instructor contact details, the university logo and the instructor's assignment text; the course dataset and the player-level TFF squad records collected for Q4 (their source links remain in the report and in [`data/README.md`](data/README.md)); and the stock images of the original slide design, which are replaced by neutral graphics. The Work Order is summarized instead of reproduced.
 
-This repository is a public edition of the course submission:
+## Reproducibility
 
-- no student numbers, instructor contact details, university logo or instructor-provided assignment text;
-- the course dataset (`qry_ANationalMatch_Data.xlsx`) is not redistributed, and neither are the player-level TFF squad records collected for Q4. Their source links remain in the report's references and in [`data/README.md`](data/README.md);
-- the Work Order is summarized instead of reproduced;
-- the slide deck uses neutral graphics instead of the stock images and logo of the original design.
+The original datasets are withheld, so the analysis cannot be re-run from this repository alone.
+
+- **What you can verify:** the published totals and rankings in the workbook, the report and the slides agree with each other (for example 261 + 150 + 249 = 660 matches), and every metric, threshold, formula and correction is documented in [`methodology/`](methodology/) and in Section 4 and the appendices of the report.
+- **What you cannot recompute:** the workbook holds static values copied from the original, not recalculated ones, and has no formulas or PivotTables. Results for groups with fewer than 3 matches are suppressed and cannot be recovered.
+- **What you need to rebuild it:** the course dataset `qry_ANationalMatch_Data.xlsx` (660 rows, 63 columns), which the course instructor supplied and which is not redistributed, and the five TFF squad announcements listed under [Sources and attribution](#sources-and-attribution) for Q4. With both, the steps in the report and the cleaning log (C01 to C22) describe how to rebuild the original workbook.
+- **Q4 squad records:** the squad data was collected from the TFF pages with an automated tool and has not been fully checked by hand, so a rebuild should check it again.
 
 ## Limitations
 
@@ -101,6 +109,12 @@ This project was completed by Group C at Istanbul Atlas University. Contribution
 
 The full reference list is at the end of the report.
 
-## Status and licence
+The full reference list is at the end of the report.
 
-No licence has been chosen yet. Until one is added, all rights are reserved by the authors. The match dataset belongs to its provider and is not covered by any licence of this repository.
+## How to cite
+
+Group C (Rüzgar, E., Karadaş, E., Pekmezci, O., Biçen, B., & Brahim, K.). (2026). *Turkish National Football Team data analytics project* [Course project, 1418211009 Data Visualization]. Istanbul Atlas University. https://github.com/Septhomnia/turkish-national-football-team-data-analytics
+
+## Public-sharing policy
+
+This repository is shared publicly to document a completed academic project for educational and portfolio purposes. The contributors have not granted an open-source licence. The report, presentation, workbook and charts remain the authors' work: they may be read, linked and cited with attribution, and any other reuse needs the authors' permission. The match dataset, the TFF announcements and the Wikipedia material belong to their providers and are not covered by this repository.
