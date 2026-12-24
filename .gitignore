@@ -1,0 +1,107 @@
+# Strict allowlist: everything is ignored unless it is listed under "Approved files" below.
+# To publish a new file, add its exact path there on purpose.
+*
+# keep directories traversable so the allowlisted files below can be found
+!*/
+
+# Safety net (these also fall under the catch-all above)
+# original academic submission files and raw datasets
+qry_ANationalMatch_Data*
+*Project-GroupC-*
+data/supplementary/
+*squad*
+# unapproved Office, data and archive files
+*.csv
+*.tsv
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.xls
+*.xlsx
+*.xlsm
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.odt
+*.ods
+*.odp
+# environment files, credentials, keys and tokens
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+*token*
+*api_key*
+*apikey*
+# Office temporary files, backups, logs and caches
+~$*
+.~lock.*
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.rej
+*.swp
+*~
+*.log
+__pycache__/
+*.pyc
+.cache/
+.ipynb_checkpoints/
+node_modules/
+# operating-system, editor and local configuration
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+CLAUDE.md
+# personal documents and internal reports
+*validation*
+*VALIDATION*
+*audit*
+*AUDIT*
+portfolio-validation/
+portfolio-build/
+internal/
+private/
+personal/
+notes/
+
+# Approved files (exactly 22) - re-included last so they win over the rules above
+!/.gitignore
+!/README.md
+!/data/README.md
+!/methodology/cleaning_log.md
+!/methodology/definitions.md
+!/workbook/README.md
+!/workbook/Turkish-National-Team-Analytics-Workbook-aggregated.xlsx
+!/docs/presentation/Turkish-National-Team-Analytics-Presentation.pdf
+!/docs/report/Turkish-National-Team-Analytics-Report.pdf
+!/docs/images/overview-outcomes-by-decade.png
+!/docs/images/q1-top-opponents.png
+!/docs/images/q2-points-per-match-by-month.png
+!/docs/images/q2-win-rate-by-month.png
+!/docs/images/q3-host-cities.png
+!/docs/images/q3-stadiums.png
+!/docs/images/q4-clubs-2025-squads.png
+!/docs/images/q5-coaches-ppm-and-matches.png
+!/docs/images/q5-three-coaches-result-distribution.png
+!/docs/images/q6-local-vs-foreign-ppm-by-period.png
+!/docs/images/q6-local-vs-foreign-results.png
+!/docs/images/q6-ppm-by-decade-local-vs-foreign.png
+!/docs/images/q7-referee-nationality-ppm.png
