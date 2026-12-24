@@ -2,7 +2,7 @@
 
 A descriptive analysis of 660 matches played by the Turkish A National Football Team between 1923 and 2026, covering opponents, months, stadiums and cities, clubs, coaches and referees.
 
-**Status:** completed academic project. It was built by **Group C** at **Istanbul Atlas University** for the course *1418211009 Data Visualization* (instructor: Dr. Mustafa Çoruh). The repository is a public portfolio edition of the course submission and is not under active development.
+**Status:** completed academic project. It was built by **Group C** at **Istanbul Atlas University** for the course *Data Visualization* (instructor: Dr. Mustafa Çoruh). The repository is a public portfolio edition of the course submission and is not under active development.
 
 ![Match outcomes of the Turkish National Team by decade](docs/images/overview-outcomes-by-decade.png)
 
@@ -60,7 +60,7 @@ Overall, Türkiye won 261, drew 150 and lost 249 of the 660 matches: a win rate 
 
 | | Original academic workbook (course submission) | Public aggregated workbook (this repository) |
 |---|---|---|
-| Purpose | Working analysis, graded with the course | Showcase of the results |
+| Purpose | Original academic analysis and course submission | Showcase of the results |
 | Sheets | 17, including the raw dataset, the cleaned match table and squad records | 13, aggregated results only |
 | Calculations | Live formulas, 22 Excel tables, 21 PivotTables | Static values, 19 Excel tables, no PivotTables or formulas |
 | Charts | 22 charts, 11 of them PivotCharts, 3 slicers | 22 ordinary charts, no slicers |
@@ -75,8 +75,9 @@ The original workbook is not published. Section 4 of the report describes it.
 
 The original datasets are withheld, so the analysis cannot be re-run from this repository alone.
 
-- **What you can verify:** the published totals and rankings in the workbook, the report and the slides agree with each other (for example 261 + 150 + 249 = 660 matches), and every metric, threshold, formula and correction is documented in [`methodology/`](methodology/) and in Section 4 and the appendices of the report.
-- **What you cannot recompute:** the workbook holds static values copied from the original, not recalculated ones, and has no formulas or PivotTables. Results for groups with fewer than 3 matches are suppressed and cannot be recovered.
+- **Internal consistency checks:** the published totals and rankings agree across the workbook, the report and the slides (for example 261 + 150 + 249 = 660 matches), and every metric, threshold, formula and correction is documented in [`methodology/`](methodology/) and in Section 4 and the appendices of the report. These checks show that the documents are consistent with each other.
+- **No independent validation:** the results have not been replicated by a third party or checked against official statistics, and the records flagged as unverified under [Limitations](#limitations) remain unverified.
+- **What you cannot recompute:** the workbook holds static values copied from the original, not recalculated ones, and has no formulas or PivotTables. Results for groups with fewer than 3 matches are not directly disclosed (shown as `n<3`); this protects individual matches but does not guarantee that such values could never be inferred from other published figures.
 - **What you need to rebuild it:** the course dataset `qry_ANationalMatch_Data.xlsx` (660 rows, 63 columns), which the course instructor supplied and which is not redistributed, and the five TFF squad announcements listed under [Sources and attribution](#sources-and-attribution) for Q4. With both, the steps in the report and the cleaning log (C01 to C22) describe how to rebuild the original workbook.
 - **Q4 squad records:** the squad data was collected from the TFF pages with an automated tool and has not been fully checked by hand, so a rebuild should check it again.
 
@@ -105,15 +106,13 @@ This project was completed by Group C at Istanbul Atlas University. Contribution
 - **Squad announcements used for Q4** (Turkish Football Federation, 2025):
   [14.03.2025](https://www.tff.org/default.aspx?pageID=202&ftxtID=47025), [28.05.2025](https://www.tff.org/default.aspx?pageID=202&ftxtID=47692), [29.08.2025](https://www.tff.org/default.aspx?ftxtID=48263&pageID=202), [03.10.2025](https://www.tff.org/default.aspx?ftxtID=48600&pageID=202), [07.11.2025](https://www.tff.org/default.aspx?pageID=202&ftxtID=48927).
 - **Stadium name history:** [Wikipedia, "BJK İnönü Stadium"](https://en.wikipedia.org/wiki/BJK_%C4%B0n%C3%B6n%C3%BC_Stadium) (CC BY-SA) and the [Beşiktaş JK facilities page](https://bjk.com.tr/en/cms/tesisler/6/106/), both secondary sources.
-- **Course materials:** DV-1009 Data Visualization (Dr. Mustafa Çoruh). The Citi Bike example project was used only as a structural model for the presentation; no data or findings from it are used.
-
-The full reference list is at the end of the report.
+- **Course materials:** Data Visualization course (Dr. Mustafa Çoruh). The Citi Bike example project was used only as a structural model for the presentation; no data or findings from it are used.
 
 The full reference list is at the end of the report.
 
 ## How to cite
 
-Group C (Rüzgar, E., Karadaş, E., Pekmezci, O., Biçen, B., & Brahim, K.). (2026). *Turkish National Football Team data analytics project* [Course project, 1418211009 Data Visualization]. Istanbul Atlas University. https://github.com/Septhomnia/turkish-national-football-team-data-analytics
+Group C (Rüzgar, E., Karadaş, E., Pekmezci, O., Biçen, B., & Brahim, K.). (2026). *Turkish National Football Team data analytics project* [Course project, Data Visualization]. Istanbul Atlas University. https://github.com/Septhomnia/turkish-national-football-team-data-analytics
 
 ## Public-sharing policy
 
