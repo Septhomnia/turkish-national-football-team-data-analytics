@@ -55,12 +55,13 @@ The original workbook was submitted for the course and is not published. The pub
 
 This repository does not include the course dataset, player-level squad records, student numbers or instructor contact details. The university logo, assignment text and stock images are also removed.
 
-In the public workbook, results for groups with fewer than 3 matches appear as `n<3`. The Q6 decade chart also leaves out the 1920s and 1980s. This hides the values directly, but someone might still estimate some of them from other totals.
+The public workbook shows all aggregated results, including stadium, city, coach and referee country groups with only one or two matches. Such a group can describe a single match.
 
 ## Limitations
 
 - **Q4:** the five announcements list 40 players who were called up, not who played. They cannot show a historical club ranking. The data was collected with an automated tool and was not fully checked by hand.
 - **Unverified data:** some match and referee records look incorrect or unclear (see Appendix B of the report). Some stadium names were not checked. Combining the İnönü names relies on Wikipedia.
+- **Small groups:** results based on very few matches say little and should not be compared with large groups. The ranking limits (at least 20 matches for months and coaches, 10 for referee countries) still apply.
 - **Comparisons:** the historical period affects many results. Opponent strength is not considered.
 - **Checking the results:** totals agree across the workbook, report and slides. This shows consistency, not accuracy. The results have not been checked independently or against official statistics.
 - **Rebuilding:** this repository alone is not enough to repeat the analysis. You need the course dataset and the squad announcements below.

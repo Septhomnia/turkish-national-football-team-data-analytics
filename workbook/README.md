@@ -17,7 +17,7 @@ All numbers in the public workbook are the values saved in the original workbook
 
 ## Small groups
 
-Results of groups with fewer than 3 matches (venues, cities, referee countries, and coaches in the full coach list of Q5) are shown as `n<3`; the match counts are kept. In the Q6 decade table the 1920s and 1980s are suppressed completely (one of the two coach groups had fewer than 3 matches) and are left out of its chart. Totals elsewhere are unchanged.
+All aggregated results are shown as saved in the original workbook, including stadiums, cities, referee countries, coaches and decades with only one or two matches. Such a group can describe a single match, so read these figures with care. The ranking thresholds are unchanged: at least 20 matches for months and coaches, and at least 10 for referee countries.
 
 ## Sheets
 

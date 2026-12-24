@@ -2,9 +2,9 @@
 
 ## Match data (not published)
 
-The analysis is based on `qry_ANationalMatch_Data.xlsx`, supplied by the course instructor (Istanbul Atlas University, course 1418211009 Data Visualization). It has one row per match of the Turkish A National Football Team: 660 matches from 26 October 1923 to 15 November 2026, 63 columns, 94 opponents.
+The analysis is based on `qry_ANationalMatch_Data.xlsx`, supplied by the course instructor (Istanbul Atlas University, Data Visualization course). It has one row per match of the Turkish A National Football Team: 660 matches from 26 October 1923 to 15 November 2026, 63 columns, 94 opponents.
 
-The file is **not** included in this repository because its redistribution terms are not known. The public workbook contains only aggregated results (counts, rates and rankings by opponent, month, stadium, city, coach and referee country), and results of groups with fewer than 3 matches are suppressed.
+The file is **not** included in this repository because its redistribution terms are not known. The public workbook contains only aggregated results (counts, rates and rankings by opponent, month, stadium, city, coach and referee country). All aggregated results are shown, including groups with only one or two matches.
 
 Main column groups: match identification, date and time, opponent and confederation, result and goals, FIFA ranking and team value (many zeros mean "not available"), tournament, stadium, city and country, attendance, referee, and both coaches. The dataset has no player or club information, which is why Q4 uses separate data.
 
